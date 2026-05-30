@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Builder",
+  "description": "A comprehensive invoice and quotation builder with local database storage, client management, item registry, and integrated WhatsApp receipt sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
